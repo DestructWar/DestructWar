@@ -1,34 +1,42 @@
-<p align="center">
-  <a href="https://dominionwar.vercel.app/"><img src="assets/banner.svg" alt="War. Beyond Code. Beyond Limits." width="100%"></a>
-</p>
+<p><a href="https://dominionwar.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png"><img src="assets/hero.png" alt="DestructWar. War. Beyond Code. Beyond Limits." width="100%"></picture></a></p>
 
-I'm **War**, a full stack developer working on artificial intelligence, cybersecurity and systems. I turn AI models into tools people can actually use, and I build security tools and Discord and FiveM backends.
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/about-light.svg"><img src="assets/headings/about-dark.svg" alt="About" height="38"></picture></h2>
+
+I'm **War**, a full stack developer working on artificial intelligence, cybersecurity and systems. I turn AI models into tools people can actually use.
+
+Most of my open source work is model engineering: training small language models from scratch, inspecting and comparing model files, testing prompts, and measuring how well models handle Arabic. The rest is tools for the systems around them, from network health and file integrity to storage and logs.
+
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/projects-light.svg"><img src="assets/headings/projects-dark.svg" alt="Featured projects" height="38"></picture></h2>
+
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/projects-ai-light.svg"><img src="assets/headings/projects-ai-dark.svg" alt="Artificial Intelligence &amp; Language Models" height="24"></picture></h3>
 
 <p>
-  <a href="https://dominionwar.vercel.app/"><img src="assets/website.svg" alt="Visit my website: dominionwar.vercel.app" height="48"></a>
-  <img src="assets/germany.svg" alt="Based in Germany" height="48">
+  <a href="https://github.com/DestructWar/ModelDev"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/modeldev-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/modeldev-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/modeldev-light.svg"><img src="assets/cards/modeldev-dark.svg" alt="ModelDev: Compact framework for training small language models: tokenizer, pretraining, LoRA, quantisation, evaluation, export. Python, Apache-2.0." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/ModelDiff"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/modeldiff-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/modeldiff-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/modeldiff-light.svg"><img src="assets/cards/modeldiff-dark.svg" alt="ModelDiff: See what changed between two models: configuration, tensors, tokenizer, memory and speed. Python, Apache-2.0." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/TensorScope"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/tensorscope-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/tensorscope-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/tensorscope-light.svg"><img src="assets/cards/tensorscope-dark.svg" alt="TensorScope: See what is inside SafeTensors and GGUF model files without running them. Python, Apache-2.0." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/PromptBench"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/promptbench-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/promptbench-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/promptbench-light.svg"><img src="assets/cards/promptbench-dark.svg" alt="PromptBench: Test and compare prompt versions with repeatable checks and statistics. Python, MIT." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/ArabicEval"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/arabiceval-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/arabiceval-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/arabiceval-light.svg"><img src="assets/cards/arabiceval-dark.svg" alt="ArabicEval: Measure how well a language model handles Modern Standard, Saudi and Hijazi Arabic. Python, Apache-2.0." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/TokenScope"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/tokenscope-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/tokenscope-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/tokenscope-light.svg"><img src="assets/cards/tokenscope-dark.svg" alt="TokenScope: Count, compare and explore tokens offline, with Arabic analysis. Rust, MIT." width="49.5%"></picture></a>
 </p>
 
-## Languages and technologies
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/projects-systems-light.svg"><img src="assets/headings/projects-systems-dark.svg" alt="Systems Engineering &amp; Developer Tools" height="24"></picture></h3>
 
-<img src="assets/stack.svg" alt="Languages: Python, TypeScript, JavaScript, Rust, Go, C++, C#, Java, Lua, SQL, PowerShell, Bash, HTML, CSS, GLSL. AI and models: PyTorch, Transformers, SafeTensors, GGUF, LoRA. Backend: Node.js, Discord.js, WebSockets, REST APIs, AI agents. Databases: PostgreSQL, MySQL, MongoDB, Redis, SQLite. Platforms: FiveM, Vercel, GitHub Actions, Windows Server, WebGL." width="100%">
+<p>
+  <a href="https://github.com/DestructWar/FileAtlas"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/fileatlas-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/fileatlas-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/fileatlas-light.svg"><img src="assets/cards/fileatlas-dark.svg" alt="FileAtlas: Find duplicates, see where storage goes, verify backups and organise folders from an approved plan. Python, MIT." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/LogTally"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/logtally-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/logtally-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/logtally-light.svg"><img src="assets/cards/logtally-dark.svg" alt="LogTally: Count log levels and group repeated errors. Java, MIT." width="49.5%"></picture></a>
+</p>
 
-## AI and language models
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/projects-security-light.svg"><img src="assets/headings/projects-security-dark.svg" alt="Cybersecurity &amp; Infrastructure" height="24"></picture></h3>
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**ModelDev**](https://github.com/DestructWar/ModelDev) | Trains small language models from scratch, from tokenizer to export | Python |
-| [**ModelDiff**](https://github.com/DestructWar/ModelDiff) | Shows what changed between two models | Python |
-| [**TensorScope**](https://github.com/DestructWar/TensorScope) | Looks inside SafeTensors and GGUF files without running them | Python |
-| [**PromptBench**](https://github.com/DestructWar/PromptBench) | Tests prompt versions and finds the cases a new wording broke | Python |
-| [**ArabicEval**](https://github.com/DestructWar/ArabicEval) | Measures how well a model handles Standard, Saudi and Hijazi Arabic | Python |
-| [**TokenScope**](https://github.com/DestructWar/TokenScope) | Counts and compares tokens offline, with Arabic analysis | Rust |
+<p>
+  <a href="https://github.com/DestructWar/NetScope"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/netscope-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/netscope-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/netscope-light.svg"><img src="assets/cards/netscope-dark.svg" alt="NetScope: A quiet look at your own network connection: latency, loss, DNS and health reports. Go, MIT." width="49.5%"></picture></a>
+  <a href="https://github.com/DestructWar/HashCheck"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/cards/hashcheck-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/cards/hashcheck-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/cards/hashcheck-light.svg"><img src="assets/cards/hashcheck-dark.svg" alt="HashCheck: Print and verify SHA-256 and SHA-512 file checksums. C#, MIT." width="49.5%"></picture></a>
+</p>
 
-## Systems and everyday tools
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/stack-light.svg"><img src="assets/headings/stack-dark.svg" alt="Technology stack" height="38"></picture></h2>
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**NetScope**](https://github.com/DestructWar/NetScope) | Checks your own connection: latency, loss, DNS and health reports | Go |
-| [**FileAtlas**](https://github.com/DestructWar/FileAtlas) | Finds duplicates, verifies backups and organises folders from a plan you approve | Python |
-| [**HashCheck**](https://github.com/DestructWar/HashCheck) | Prints and verifies SHA-256 and SHA-512 checksums | C# |
-| [**LogTally**](https://github.com/DestructWar/LogTally) | Counts log levels and groups repeated errors | Java |
+<p><picture><source media="(max-width: 1011px) and (prefers-color-scheme:light)" srcset="assets/stack-mobile-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="assets/stack-mobile-dark.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" alt="Languages: Python, TypeScript, JavaScript, Rust, Go, C++, C#, Java, Lua, SQL, PowerShell, Bash, HTML, CSS, GLSL. AI and models: PyTorch, Transformers, SafeTensors, GGUF, LoRA. Backend: Node.js, Discord.js, WebSockets, REST APIs, AI agents. Databases: PostgreSQL, MySQL, MongoDB, Redis, SQLite. Platforms: FiveM, Vercel, WebGL, GitHub Actions, Windows Server." width="100%"></picture></p>
+
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/headings/portfolio-light.svg"><img src="assets/headings/portfolio-dark.svg" alt="Portfolio" height="38"></picture></h2>
+
+<p><a href="https://dominionwar.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.png"><img src="assets/portfolio.png" alt="Explore the portfolio at dominionwar.vercel.app" width="100%"></picture></a></p>
