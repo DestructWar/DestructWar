@@ -6,7 +6,12 @@ I'm **War**, a full stack developer working on artificial intelligence, cybersec
 
 <p>
   <a href="https://dominionwar.vercel.app/"><img src="assets/website.svg" alt="Visit my website: dominionwar.vercel.app" height="48"></a>
+  <img src="assets/germany.svg" alt="Based in Germany" height="48">
 </p>
+
+## Languages and technologies
+
+<img src="assets/stack.svg" alt="Languages: Python, TypeScript, JavaScript, Rust, Go, C++, C#, Java, Lua, SQL, PowerShell, Bash, HTML, CSS, GLSL. AI and models: PyTorch, Transformers, SafeTensors, GGUF, LoRA. Backend: Node.js, Discord.js, WebSockets, REST APIs, AI agents. Databases: PostgreSQL, MySQL, MongoDB, Redis, SQLite. Platforms: FiveM, Vercel, GitHub Actions, Windows Server, WebGL." width="100%">
 
 ## AI and language models
 
@@ -27,7 +32,3 @@ I'm **War**, a full stack developer working on artificial intelligence, cybersec
 | [**FileAtlas**](https://github.com/DestructWar/FileAtlas) | Finds duplicates, verifies backups and organises folders from a plan you approve | Python |
 | [**HashCheck**](https://github.com/DestructWar/HashCheck) | Prints and verifies SHA-256 and SHA-512 checksums | C# |
 | [**LogTally**](https://github.com/DestructWar/LogTally) | Counts log levels and groups repeated errors | Java |
-
-## Languages
-
-Python, JavaScript and Node.js, Lua, C++, Java, C#, Go, Rust, SQL, PowerShell, HTML and CSS.
